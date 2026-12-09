@@ -1,0 +1,69 @@
+learning terms 
+
+##postman
+-tools used by developer to test the APLs (Application programmin interface)
+-helps developers check whether the frontend and backend of an application communicate correctly.
+-instead of opening your frontend to check whether it works, you can use Postman to send a request directly to your backend.
+-Tests the backend API independently, without needing the frontend.
+-It helps you test whether your APIs are working correctly.
+Postman allows you to send different types of HTTP requests:
+Method	Purpose
+GET	Retrieve data
+POST	Create new data
+PUT	Update existing data
+PATCH	Partially update data
+DELETE	Delete data
+
+
+##jira 
+-project management and issue-tracking tool used by software development teams to plan, organize, track, and manage their work.
+-Jira helps a team know what needs to be done, who is responsible for it, and how much progress has been made.
+-Plan and assign development tasks
+
+## react
+-React is a JavaScript library used to build interactive and dynamic user interfaces (UI), especially for websites and web applications.
+-allows to divide your website into smaller, reusable components.
+-Passing data between components
+-Props pass information from a parent component to a child component.
+
+##vite 
+-frontend build tool used to create, run, and build modern web applications.
+-ite provides the development environment that helps you write code, run your application locally, and prepare it for deployment.
+-Vite provides A local development server.
+   npm run dev
+
+##JavaScript (JS) and TypeScript (TS)
+-languages used for web development.
+-TypeScript is built on top of JavaScript and adds static type checking.
+-JavaScript is a programming language that makes websites interactive and functional.
+
+##tailwind CSS
+-Tailwind CSS is a utility-first CSS framework used to design and style websites quickly.
+-It allows developers to style HTML elements directly using predefined CSS classes instead of writing separate CSS rules for every element.
+-write CSS styling inside your HTML or React components using ready-made class names.
+
+##Nodemailer
+-Nodemailer is a Node.js module used to send emails from your backend application.
+-Nodemailer allows your backend to send emails automatically, such as registration confirmations, OTPs, password-reset links and order notifications.
+
+##email js
+-EmailJS is a service that allows you to send emails directly from your frontend application using JavaScript, without needing to build your own email-sending backend.
+-such as submitting a contact form, requesting information, or sending feedback.
+
+##database
+
+##JWT
+
+##difference between session cookies and localstorage
+-browser storage mechanisms used to store information on a user's device.
+
+--Local Storage stores data in the browser with no automatic expiration date
+    -the stored data remains until it is manually removed or cleared.
+--Session Storage stores data for the duration of a browser tab's page session.
+--Cookies are small pieces of data stored by the browser and associated with a website.
+    -tracking user preferences.
+    -website's memory
+
+##hash 
+-Hash is a technique that converts data into a fixed-size value using a mathematical function called a hash function.
+    -is one-way

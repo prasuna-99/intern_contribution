@@ -67,3 +67,21 @@ DELETE	Delete data
 ##hash 
 -Hash is a technique that converts data into a fixed-size value using a mathematical function called a hash function.
     -is one-way
+gradually add functionality:
+1. React useState
+   Capture and manage the user's input.
+
+2. onChange
+   Update the form data when the user types.
+
+3. onSubmit
+   Handle registration when the user clicks the button.
+
+4. Validation
+   Check email, password and confirm password.
+
+5. Express + PostgreSQL
+   Send registration data to the backend and save the user.
+
+6. bcrypt
+   Hash the password securely before storing it.
